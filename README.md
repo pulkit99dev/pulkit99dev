@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pulkit99dev.github.io"><img src="https://img.shields.io/badge/Website-pulkit99dev.github.io-00F5A0?style=for-the-badge&logo=googlechrome&logoColor=0B0F1E"/></a>
+  <a href="https://pulkitnagpal.netlify.app"><img src="https://img.shields.io/badge/Website-pulkitnagpal.netlify.app-00F5A0?style=for-the-badge&logo=googlechrome&logoColor=0B0F1E"/></a>
   <a href="https://www.linkedin.com/in/pn19/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:pulkitnagpal987654321@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-F43F5E?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=pulkit99dev&style=for-the-badge&color=A855F7&label=Profile%20views" alt="profile views"/>

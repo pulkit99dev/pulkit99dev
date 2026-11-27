@@ -45,10 +45,10 @@
     </g>
 
     <!-- shield mark -->
-    <g class="float" transform="translate(70 92) scale(.26)">
+    <g transform="translate(70 92) scale(.26)"><g class="float">
       <path d="M400 150 L590 222 V395 C590 520 505 600 400 650 C295 600 210 520 210 395 V222 Z" fill="#0B1226" stroke="url(#hl)" stroke-width="22" stroke-linejoin="round"/>
       <text x="400" y="468" text-anchor="middle" class="t" font-weight="800" font-size="190" fill="url(#hl)">PN</text>
-    </g>
+    </g></g>
 
     <text x="250" y="132" class="t" font-weight="800" font-size="62" fill="#F1F5FF" letter-spacing="-1">Pulkit Nagpal</text>
     <text x="252" y="172" class="t" font-weight="600" font-size="22" fill="url(#hl)">Incident Response · Threat Hunting · Detection Engineering</text>
